@@ -1,0 +1,4 @@
+tt_instrument_id,product,contract,quote_path_template,point_value,display_factor,currency
+16622479948898305146,ES,ESZ26,D:/tick_data/100_ms/ES/{date}/FUT_ESZ26.parquet,50,1,USD
+14198119291106514048,DAX,DAXZ26,D:/tick_data/100_ms/DAX/{date}/FUT_DAXZ26.parquet,25,1,EUR
+
